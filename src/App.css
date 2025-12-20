@@ -1,109 +1,15 @@
 .App {
   display: flex;
+  width: 100%;
   min-height: 100vh;
-}
-
-.sidebar {
-  width: 280px;
-  background-color: #1a1a2e;
-  color: white;
-  padding: 20px;
-  text-align: left;
-  flex-shrink: 0;
-}
-
-.sidebar h2 {
-  font-size: 1.5rem;
-  margin-bottom: 5px;
-  color: #fff;
-}
-
-.sidebar h2 span {
-  display: block;
-  font-size: 0.8rem;
-  font-weight: normal;
-  color: #aaa;
-  margin-top: 5px;
-}
-
-.sidebar .menu {
-  margin-top: 30px;
-}
-
-.sidebar .menu h4,
-.sidebar .hotlines h4 {
-  color: #888;
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  margin-bottom: 15px;
-}
-
-.sidebar .menu a {
-  display: block;
-  color: #fff;
-  text-decoration: none;
-  padding: 10px 0;
-  font-size: 1rem;
-}
-
-.sidebar .menu a:hover {
-  color: #61dafb;
-}
-
-.sidebar .hotlines {
-  margin-top: 40px;
-}
-
-.sidebar .hotlines h3 {
-  font-size: 0.9rem;
-  color: #fff;
-  margin-bottom: 10px;
-}
-
-.sidebar .hotlines p {
-  color: #ccc;
-  font-size: 0.85rem;
-  margin: 5px 0;
-  line-height: 1.4;
+  font-family: 'Poppins', sans-serif;
 }
 
 .content {
   flex: 1;
-  padding: 40px;
-  background-color: #f5f5f5;
+  margin-left: 300px;
+  padding: 20px 40px 40px 40px;
+  overflow-y: auto;
+  font-family: 'Poppins', sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}

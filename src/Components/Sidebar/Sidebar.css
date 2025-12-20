@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.sidebar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 280px;
+  background-color: #226b85;
+  color: white;
+  padding: 20px 20px 20px 20px;
+  text-align: left;
+  flex-shrink: 0;
+  height: calc(100vh - 40px);
+  border-radius: 15px;
+  overflow-y: hidden;
+  box-sizing: border-box;
+}
+
+
+.sidebar .subt {
+  font-size: 0.9rem;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sidebar .menu {
+  margin-top: 1px;
+}
+
+.sidebar .menu h3,
+.sidebar .hotlines h3 {
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar .menu h3::after,
+.sidebar .hotlines h3::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background-color: #fff;
+}
+
+.sidebar .menu h4,
+.sidebar .hotlines h4 {
+  color: #fff;
+  font-size: 1rem;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.sidebar .menu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 0;
+  font-size: 1rem;
+  position: relative;
+  padding-left: 15px;
+  transition: all 0.3s ease;
+}
+
+.sidebar .menu a::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 0;
+  background-color: #61dafb;
+  border-radius: 0 2px 2px 0;
+  transition: height 0.3s ease;
+}
+
+.sidebar .menu a.active::before {
+  height: 100%;
+}
+
+.sidebar .menu a:hover {
+  color: #61dafb;
+}
+
+.sidebar .menu a .icon {
+  font-size: 1.2rem;
+}
+
+.sidebar .hotlines {
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.sidebar .hotlines h4 {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  color: #226b85 !important;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.sidebar .hotlines p {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #ccc;
+  font-size: 0.85rem;
+  margin: 5px 0;
+  line-height: 1.4;
+}
+
+.sidebar .hotlines p .icon {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.sidebar .hotlines .cho-info {
+  margin-top: 10px;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar .hotlines .cho-info p {
+  color: #226b85 !important;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.sidebar .hotlines .cho-info .icon {
+  color: #226b85 !important;
+  font-size: 1rem;
+} 
+
+.sidebar img {
+    width: 200px;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}

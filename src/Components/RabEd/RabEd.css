@@ -1,0 +1,233 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.raven-header {
+    font-size: 15px;
+    font-weight: bold;
+        color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #226b85;
+    border-radius: 20px;
+}
+
+.rabed-content {
+    margin-top: 10px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+.title h1 {
+    font-size: 30px;
+    color: #226b85;
+    margin: 0 0 10px 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+}
+
+.title span {
+    font-size: 14px;
+    color: #226b85 !important;
+    display: block;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.articles-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.rabed-article {
+    display: block;
+    text-decoration: none;
+    background-color: #226b85;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.rabed-article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.rabed-article .post h3 {
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.rabed-article .post h5 {
+    color: #d0e8f0;
+    font-size: 0.9rem;
+    font-weight: normal;
+    margin: 5px 0;
+}
+
+.rabed-article .post h5 span {
+    font-weight: bold;
+    color: #fff;
+}
+
+.rabed-article .post p {
+    color: #fff;
+    line-height: 1.6;
+    margin-top: 15px;
+    font-size: 0.95rem;
+}
+
+/* Article Detail View */
+.article-detail {
+    position: relative;
+    background-color: #226b85;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.back-button {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+}
+
+.back-button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.article-image {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    background-color: #e0e0e0;
+    max-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.2s;
+}
+
+.article-image:hover {
+    transform: scale(1.02);
+}
+
+.article-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Image Modal/Lightbox */
+.image-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    cursor: pointer;
+    animation: fadeIn 0.3s ease;
+    overflow: hidden;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content img {
+    max-width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+    transition: transform 0.1s ease-out;
+    cursor: zoom-in;
+}
+
+.article-content h2 {
+    color: #fff;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    padding: 0;
+}
+
+.article-meta {
+    color: #d0e8f0;
+    padding: 0;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.article-meta .author {
+    color: #fff;
+    font-weight: bold;
+}
+
+.article-date {
+    color: #d0e8f0;
+    padding: 0;
+    margin: 0 0 20px 0;
+    font-size: 0.9rem;
+}
+
+.article-body {
+    padding: 0;
+    color: #fff;
+}
+
+.article-body p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+.article-body p:last-child {
+    margin-bottom: 0;
+}
